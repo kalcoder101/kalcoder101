@@ -16,7 +16,7 @@
 <img src="https://api.iconify.design/tabler:users.svg?color=%23A7A459" width="16" height="16" /> &nbsp;IRL Friends: still compiling<br>
 <img src="https://api.iconify.design/tabler:door-exit.svg?color=%23A7A459" width="16" height="16" /> &nbsp;Goes outside: only for wifi outages<br>
 <img src="https://api.iconify.design/tabler:mood-happy.svg?color=%23A7A459" width="16" height="16" /> &nbsp;People: prefer them in anime form<br>
-<img src="https://api.iconify.design/tabler:hammer.svg?color=%23A7A459" width="16" height="16" /> &nbsp;Currently shipping: iTutor · TWSS · SokoTrack<br>
+<img src="https://api.iconify.design/tabler:hammer.svg?color=%23A7A459" width="16" height="16" /> &nbsp;Currently shipping: Muyahub · TWSS · SokoTrack<br>
 </div>
 <br>
 <hr>
