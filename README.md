@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./assets/wow.jpeg" width="25%" align="right" />
+<img src="./assets/02a3c7f1-3e92-4b3f-a23e-7396e2a4b846_removalai_preview.png" width="25%" align="right" />
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inconsolata&weight=500&size=27&pause=300&color=A7A459&multiline=true&width=500&height=75&lines=Hello+%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF;I'm+kal+%2Ca+creative+developer+%E2%9C%A9" alt="Typing SVG" width="350" /></a>
 <br><br>
 <div align="left">
